@@ -8,6 +8,12 @@ export type Project = {
 /** A hand-picked slice of open-source work. The full catalogue lives on GitHub. */
 export const projects: Project[] = [
 	{
+		name: 'Diagrams',
+		tag: 'Architecture',
+		description: 'Animated architecture diagrams that AI agents can edit.',
+		link: 'https://github.com/math280h/diagrams',
+	},
+	{
 		name: 'GreyDNS',
 		tag: 'Kubernetes',
 		description: 'Kubernetes DNS management for centralized ingress patterns.',
